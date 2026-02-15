@@ -1,6 +1,3 @@
-Here’s a cleanly rewritten and properly formatted version in **copy-paste code block** format:
-
-````md
 # Smart Bookmark App
 
 A simple bookmark manager built using **Next.js (App Router)** and **Supabase**.
