@@ -8,14 +8,14 @@ This project allows users to log in with Google, add bookmarks, delete bookmarks
 
 ## 🚀 Live Demo
 
-🔗 Vercel URL: (add after deployment)
+🔗 Vercel URL: https://smartbookmark-theta.vercel.app
+
 
 ---
 
 ## 📂 GitHub Repository
 
-🔗 Repo URL: (add after pushing to GitHub)
-
+🔗 Repo URL: https://github.com/KaveriMetri07/smart_bookmark.git
 ---
 
 ## 🧰 Tech Stack
@@ -125,7 +125,4 @@ Deployed using Vercel with environment variables configured.
 
 **Kaveri M Metri**
 
-```
 
-If you want, I can also give you a **GitHub-professional README version** (cleaner spacing + badges + screenshots section) — that looks very strong in portfolios.
-```
